@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lievito Pizzaria · Pizza de fermentação natural no forno a lenha (site demonstrativo)</title>
+  <meta name="description" content="Site demonstrativo de pizzaria artesanal: massa de fermentação natural, forno a lenha, cardápio completo e pedidos pelo WhatsApp. Marca, preços, endereço e horários fictícios.">
+  <!-- Site demonstrativo: impede indexação. Remover esta linha na versão real do cliente. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#A3301C">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Lievito Pizzaria (demonstração)">
+  <meta property="og:description" content="Pizza de fermentação natural assada no forno a lenha. Peça pelo WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+
+  <link rel="icon" href="assets/logo/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Lievito Pizzaria (demonstração)",
+    "description": "Marca fictícia criada para demonstração. Substituir pelos dados reais do cliente.",
+    "servesCuisine": ["Pizza", "Italiana"],
+    "image": "https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?auto=format&fit=crop&w=1200&q=70",
+    "priceRange": "$$",
+    "acceptsReservations": "False",
+    "hasMenu": "#cardapio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Endereço do cliente",
+      "addressLocality": "Cidade do cliente",
+      "addressRegion": "UF",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <aside class="demo-bar" aria-label="Aviso de site demonstrativo">
+    <p><strong>Site demonstrativo.</strong>
+    <span class="demo-bar__more">Marca, preços, endereço e horários são fictícios.</span></p>
+  </aside>
+
+  <header class="header" data-header>
+    <div class="wrap header__inner">
+      <a class="logo" href="#inicio" aria-label="Lievito Pizzaria, voltar ao início">
+        <svg class="logo__mark" viewBox="0 0 48 48" width="42" height="42" aria-hidden="true" focusable="false">
+          <circle cx="24" cy="24" r="23" fill="currentColor"/>
+          <circle cx="24" cy="24" r="19.5" fill="none" stroke="#F6EDE0" stroke-width="1" stroke-dasharray="1.5 2.2"/>
+          <path d="M24 10c4.2 5 7.6 8.4 7.6 14a7.6 7.6 0 0 1-15.2 0c0-3.2 1.6-5.6 3.6-7.6.2 2.4 1.2 4 2.8 4.8-.6-4.4.2-7.8 1.2-11.2Z" fill="#F6EDE0"/>
+          <path d="M24 26.5c1.7 1.6 2.6 2.8 2.6 4.4a2.6 2.6 0 0 1-5.2 0c0-1.6.9-2.8 2.6-4.4Z" fill="currentColor"/>
+          <path d="M14 37.5h20" stroke="#F6EDE0" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__text">
+          <span class="logo__name">Lievito</span>
+          <span class="logo__tag">Pizzaria<span class="logo__tag-more"> · forno a lenha</span></span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
+          <span class="nav__toggle-icon" aria-hidden="true"><span></span></span>
+          <span class="nav__toggle-label">Menu</span>
+        </button>
+        <div class="nav__panel" id="menu-principal" data-menu>
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#cardapio">Cardápio</a></li>
+            <li><a class="nav__link" href="#combos">Combos</a></li>
+            <li><a class="nav__link" href="#a-casa">A casa</a></li>
+            <li><a class="nav__link" href="#galeria">Galeria</a></li>
+            <li><a class="nav__link" href="#visite">Visite</a></li>
+          </ul>
+          <div class="nav__foot">
+            <a class="btn btn--red nav__cta js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Gostaria de fazer um pedido na Lievito.">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>
+              Fazer pedido
+            </a>
+            <p class="nav__note">Entrega e retirada · ter a dom, a partir das 18h</p>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO ============================================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="kicker">Pizzaria de fermentação natural</p>
+          <h1 class="hero__title" id="hero-title">
+            Massa que descansa <em>48 horas.</em> Forno que não apaga.
+          </h1>
+          <p class="hero__lead">
+            Pizza de borda alta e leve, assada em 90 segundos na lenha, com tomate pelado,
+            fior di latte e manjericão colhido no dia. Peça pelo WhatsApp ou venha dividir uma mesa com a gente.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--red btn--lg js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero fazer um pedido para entrega.">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>
+              Pedir pelo WhatsApp
+            </a>
+            <a class="btn btn--line btn--lg" href="#cardapio">Ver o cardápio</a>
+          </div>
+          <ul class="hero__facts" aria-label="Destaques da casa">
+            <li><strong>48h</strong> de fermentação</li>
+            <li><strong>450°</strong> no forno a lenha</li>
+            <li><strong>~40 min</strong> para entrega</li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <img class="hero__img"
+               src="https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?auto=format&amp;fit=crop&amp;w=1200&amp;h=1400&amp;q=70"
+               srcset="https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?auto=format&amp;fit=crop&amp;w=700&amp;h=760&amp;q=65 700w,
+                       https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?auto=format&amp;fit=crop&amp;w=1200&amp;h=1400&amp;q=70 1200w,
+                       https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?auto=format&amp;fit=crop&amp;w=1600&amp;h=1800&amp;q=70 1600w"
+               sizes="(min-width: 960px) 50vw, 100vw"
+               width="1200" height="1400" fetchpriority="high" decoding="async"
+               alt="Pizza com molho de tomate e queijo derretido assando dentro de um forno a lenha, com chamas ao fundo">
+          <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+            <defs><path id="stamp-circle" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+            <circle cx="60" cy="60" r="58" class="stamp__bg"/>
+            <g class="stamp__ring">
+              <text><textPath href="#stamp-circle">FORNO A LENHA · MASSA DE 48H · FEITO À MÃO · </textPath></text>
+            </g>
+            <path class="stamp__flame" d="M60 40c5.2 6.2 9.4 10.4 9.4 17.4a9.4 9.4 0 0 1-18.8 0c0-4 2-7 4.4-9.4.3 3 1.5 5 3.5 6-.8-5.4.2-9.6 1.5-14Z"/>
+          </svg>
+          <p class="hero__badge">
+            <span class="hero__badge-label">Pizza da semana</span>
+            <span class="hero__badge-name">Diavola com mel de pimenta</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA ============================================== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Margherita</span><span class="ticker__dot">✦</span>
+        <span>Diavola</span><span class="ticker__dot">✦</span>
+        <span>Burrata &amp; Parma</span><span class="ticker__dot">✦</span>
+        <span>Funghi &amp; Trufa</span><span class="ticker__dot">✦</span>
+        <span>Marinara</span><span class="ticker__dot">✦</span>
+        <span>Tiramisù</span><span class="ticker__dot">✦</span>
+        <span>Margherita</span><span class="ticker__dot">✦</span>
+        <span>Diavola</span><span class="ticker__dot">✦</span>
+        <span>Burrata &amp; Parma</span><span class="ticker__dot">✦</span>
+        <span>Funghi &amp; Trufa</span><span class="ticker__dot">✦</span>
+        <span>Marinara</span><span class="ticker__dot">✦</span>
+        <span>Tiramisù</span><span class="ticker__dot">✦</span>
+      </div>
+    </div>
+
+    <!-- A CASA ============================================== -->
+    <section class="section about" id="a-casa" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <div class="about__photos reveal">
+          <div class="about__photos-frame">
+          <img class="about__img about__img--a"
+               src="https://images.unsplash.com/photo-1619710282877-638d7ee1e45d?auto=format&amp;fit=crop&amp;w=800&amp;h=960&amp;q=70"
+               srcset="https://images.unsplash.com/photo-1619710282877-638d7ee1e45d?auto=format&amp;fit=crop&amp;w=500&amp;h=600&amp;q=65 500w,
+                       https://images.unsplash.com/photo-1619710282877-638d7ee1e45d?auto=format&amp;fit=crop&amp;w=800&amp;h=960&amp;q=70 800w"
+               sizes="(min-width: 960px) 32vw, 62vw"
+               width="800" height="960" loading="lazy" decoding="async"
+               alt="Mãos abrindo uma bola de massa de pizza sobre a bancada enfarinhada">
+          <img class="about__img about__img--b"
+               src="https://images.unsplash.com/photo-1579926545913-448d525562db?auto=format&amp;fit=crop&amp;w=600&amp;h=760&amp;q=70"
+               width="600" height="760" loading="lazy" decoding="async"
+               alt="Salão do restaurante com paredes vermelhas, quadros e luz quente">
+          </div>
+          <p class="about__note">
+            <span>Desde a primeira fornada,</span> a mesma receita de massa.
+          </p>
+        </div>
+
+        <div class="about__copy reveal">
+          <p class="kicker">A casa</p>
+          <h2 class="title" id="about-title">Uma pizzaria de bairro que leva a massa <em>a sério.</em></h2>
+          <p>
+            A Lievito nasceu de um forno a lenha e de uma teimosia: fazer a massa com farinha italiana,
+            pouca levedura e muito tempo. Ela descansa dois dias antes de ir para a pá, e é isso que deixa
+            a borda aerada, crocante por fora e macia por dentro, sem pesar no estômago.
+          </p>
+          <p>
+            O salão é pequeno, com doze mesas, música baixa e a cozinha à vista. Quem prefere comer em casa
+            recebe a pizza em caixa com respiro, para a borda não amolecer no caminho.
+          </p>
+          <dl class="about__stats">
+            <div><dt>Fermentação</dt><dd>48h</dd></div>
+            <div><dt>Mesas no salão</dt><dd>12</dd></div>
+            <div><dt>Sabores no cardápio</dt><dd>8</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO ============================================== -->
+    <section class="section menu" id="cardapio" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="menu__head reveal">
+          <div>
+            <p class="kicker">Cardápio</p>
+            <h2 class="title" id="menu-title">Escolha a sua. <em>Ou duas.</em></h2>
+          </div>
+          <p class="menu__intro">
+            Todas as pizzas têm 8 fatias e 35&nbsp;cm. Massa de fermentação natural, molho de tomate pelado e
+            queijos frescos. Pergunte pela opção sem lactose.
+          </p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar cardápio por categoria">
+          <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">Tudo</button>
+          <button class="filter" type="button" data-filter="classicas" aria-pressed="false">Clássicas</button>
+          <button class="filter" type="button" data-filter="especiais" aria-pressed="false">Especiais</button>
+          <button class="filter" type="button" data-filter="entradas" aria-pressed="false">Entradas</button>
+          <button class="filter" type="button" data-filter="doces" aria-pressed="false">Doces</button>
+          <button class="filter" type="button" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+        </div>
+        <p class="visually-hidden" aria-live="polite" data-menu-status></p>
+
+        <div class="menu__board">
+          <p class="tag-demo">Preços e produtos demonstrativos</p>
+
+          <ul class="menu__list" data-menu-list>
+            <!-- Clássicas -->
+            <li class="dish" data-cat="classicas">
+              <div class="dish__top">
+                <h3 class="dish__name">Margherita</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 54</p>
+              </div>
+              <p class="dish__desc">Tomate pelado, fior di latte, manjericão fresco e azeite extravirgem.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip chip--veg">Vegetariana</li><li class="chip">Mais pedida</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma pizza Margherita.">Pedir<span class="visually-hidden"> Margherita</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="classicas">
+              <div class="dish__top">
+                <h3 class="dish__name">Marinara</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 46</p>
+              </div>
+              <p class="dish__desc">Tomate pelado, alho laminado, orégano siciliano e azeite. Sem queijo, cheia de sabor.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip chip--veg">Vegana</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma pizza Marinara.">Pedir<span class="visually-hidden"> Marinara</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="classicas">
+              <div class="dish__top">
+                <h3 class="dish__name">Calabresa da casa</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 58</p>
+              </div>
+              <p class="dish__desc">Calabresa artesanal defumada, cebola roxa, azeitona preta e fior di latte.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma pizza Calabresa da casa.">Pedir<span class="visually-hidden"> Calabresa da casa</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="classicas">
+              <div class="dish__top">
+                <h3 class="dish__name">Quatro queijos</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 64</p>
+              </div>
+              <p class="dish__desc">Fior di latte, gorgonzola, parmesão curado e provolone defumado.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip chip--veg">Vegetariana</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma pizza Quatro queijos.">Pedir<span class="visually-hidden"> Quatro queijos</span></a>
+              </div>
+            </li>
+
+            <!-- Especiais -->
+            <li class="dish" data-cat="especiais">
+              <div class="dish__top">
+                <h3 class="dish__name">Diavola</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 66</p>
+              </div>
+              <p class="dish__desc">Salame picante, fior di latte, tomate pelado e um fio de mel de pimenta na saída do forno.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip chip--hot">Picante</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma pizza Diavola.">Pedir<span class="visually-hidden"> Diavola</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="especiais">
+              <div class="dish__top">
+                <h3 class="dish__name">Burrata &amp; Parma</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 82</p>
+              </div>
+              <p class="dish__desc">Burrata inteira, presunto cru, rúcula e tomate-cereja assado. Vai para a mesa para cortar na hora.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip">Para dividir</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma pizza Burrata &amp; Parma.">Pedir<span class="visually-hidden"> Burrata &amp; Parma</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="especiais">
+              <div class="dish__top">
+                <h3 class="dish__name">Funghi &amp; Trufa</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 74</p>
+              </div>
+              <p class="dish__desc">Pizza branca com creme de parmesão, cogumelos salteados, tomilho e azeite trufado.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip chip--veg">Vegetariana</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma pizza Funghi &amp; Trufa.">Pedir<span class="visually-hidden"> Funghi &amp; Trufa</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="especiais">
+              <div class="dish__top">
+                <h3 class="dish__name">Abobrinha &amp; Limão</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 62</p>
+              </div>
+              <p class="dish__desc">Abobrinha em lâminas, ricota fresca, raspas de limão-siciliano e hortelã.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip chip--veg">Vegetariana</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma pizza Abobrinha &amp; Limão.">Pedir<span class="visually-hidden"> Abobrinha &amp; Limão</span></a>
+              </div>
+            </li>
+
+            <!-- Entradas -->
+            <li class="dish" data-cat="entradas">
+              <div class="dish__top">
+                <h3 class="dish__name">Focaccia do forno</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 28</p>
+              </div>
+              <p class="dish__desc">A nossa massa com alecrim, sal grosso e azeite, servida quente.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip chip--veg">Vegana</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma Focaccia do forno.">Pedir<span class="visually-hidden"> Focaccia do forno</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="entradas">
+              <div class="dish__top">
+                <h3 class="dish__name">Caprese</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 38</p>
+              </div>
+              <p class="dish__desc">Tomate maduro, muçarela de búfala, manjericão e azeite. Simples e fresca.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip chip--veg">Vegetariana</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma Caprese.">Pedir<span class="visually-hidden"> Caprese</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="entradas">
+              <div class="dish__top">
+                <h3 class="dish__name">Bolinhas de alho</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 24</p>
+              </div>
+              <p class="dish__desc">Massa em bolinhas assadas na lenha, manteiga de alho e parmesão. Porção com 12.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip">Para dividir</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma porção de Bolinhas de alho.">Pedir<span class="visually-hidden"> Bolinhas de alho</span></a>
+              </div>
+            </li>
+
+            <!-- Doces -->
+            <li class="dish" data-cat="doces">
+              <div class="dish__top">
+                <h3 class="dish__name">Tiramisù</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 26</p>
+              </div>
+              <p class="dish__desc">Mascarpone, biscoito embebido em café coado e cacau. Feito todo dia de manhã.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir um Tiramisù.">Pedir<span class="visually-hidden"> Tiramisù</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="doces">
+              <div class="dish__top">
+                <h3 class="dish__name">Pizza de avelã e morango</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 48</p>
+              </div>
+              <p class="dish__desc">Creme de avelã, morangos frescos e açúcar de confeiteiro. Meia pizza de 25&nbsp;cm.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip">Para dividir</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma Pizza de avelã e morango.">Pedir<span class="visually-hidden"> Pizza de avelã e morango</span></a>
+              </div>
+            </li>
+
+            <!-- Bebidas -->
+            <li class="dish" data-cat="bebidas">
+              <div class="dish__top">
+                <h3 class="dish__name">Soda italiana</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 14</p>
+              </div>
+              <p class="dish__desc">Laranja-sanguínea, limão-siciliano ou frutas vermelhas. 400&nbsp;ml.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma Soda italiana.">Pedir<span class="visually-hidden"> Soda italiana</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="bebidas">
+              <div class="dish__top">
+                <h3 class="dish__name">Cerveja artesanal</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 32</p>
+              </div>
+              <p class="dish__desc">Rótulo da semana de uma cervejaria da região. Garrafa de 600&nbsp;ml.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip">+18</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma Cerveja artesanal.">Pedir<span class="visually-hidden"> Cerveja artesanal</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="bebidas">
+              <div class="dish__top">
+                <h3 class="dish__name">Vinho da casa</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 29</p>
+              </div>
+              <p class="dish__desc">Tinto leve, servido em taça. Pergunte pela garrafa.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"><li class="chip">+18</li></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma taça de Vinho da casa.">Pedir<span class="visually-hidden"> Vinho da casa</span></a>
+              </div>
+            </li>
+            <li class="dish" data-cat="bebidas">
+              <div class="dish__top">
+                <h3 class="dish__name">Água mineral</h3>
+                <span class="dish__dots" aria-hidden="true"></span>
+                <p class="dish__price"><span class="visually-hidden">Preço: </span>R$ 7</p>
+              </div>
+              <p class="dish__desc">Com ou sem gás. 500&nbsp;ml.</p>
+              <div class="dish__foot">
+                <ul class="dish__tags"></ul>
+                <a class="dish__order js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero pedir uma Água mineral.">Pedir<span class="visually-hidden"> Água mineral</span></a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="menu__legend">
+            <p><span class="chip chip--veg">Vegetariana</span> <span class="chip chip--hot">Picante</span> Meio a meio sai pelo valor da pizza mais cara.</p>
+            <a class="btn btn--red js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Vi o cardápio e quero fazer um pedido.">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>
+              Montar meu pedido
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMBOS ============================================== -->
+    <section class="section combos" id="combos" aria-labelledby="combos-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Destaques e combos</p>
+          <h2 class="title" id="combos-title">Para a mesa <em>cheia.</em></h2>
+          <p class="tag-demo">Combos e valores demonstrativos</p>
+        </header>
+
+        <div class="combos__grid">
+          <article class="combo combo--feature reveal">
+            <img class="combo__img"
+                 src="https://images.unsplash.com/photo-1672636472961-ff82e8a02b44?auto=format&amp;fit=crop&amp;w=1000&amp;h=1300&amp;q=70"
+                 srcset="https://images.unsplash.com/photo-1672636472961-ff82e8a02b44?auto=format&amp;fit=crop&amp;w=700&amp;h=900&amp;q=65 700w,
+                         https://images.unsplash.com/photo-1672636472961-ff82e8a02b44?auto=format&amp;fit=crop&amp;w=1000&amp;h=1300&amp;q=70 1000w"
+                 sizes="(min-width: 960px) 40vw, 100vw"
+                 width="1000" height="1300" loading="lazy" decoding="async"
+                 alt="Duas pizzas artesanais, de calabresa e de tomate-cereja, servidas com uma tigela de salada">
+            <div class="combo__body">
+              <p class="combo__label">Mais pedido</p>
+              <h3 class="combo__title">Combo Família</h3>
+              <p class="combo__desc">3 pizzas (uma especial), 1 focaccia do forno e 2 sodas italianas.</p>
+              <p class="combo__price"><s>R$ 222</s> <strong>R$ 189</strong></p>
+              <a class="btn btn--cream js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero o Combo Família.">Quero esse combo</a>
+            </div>
+          </article>
+
+          <article class="combo reveal">
+            <img class="combo__img"
+                 src="https://images.unsplash.com/photo-1788272983172-dab082ca5936?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70"
+                 width="800" height="600" loading="lazy" decoding="async"
+                 alt="Pizza de pepperoni assada na lenha sobre uma mesa de mármore">
+            <div class="combo__body">
+              <p class="combo__label">Para dois</p>
+              <h3 class="combo__title">Combo Dupla</h3>
+              <p class="combo__desc">2 pizzas clássicas e 2 bebidas à escolha.</p>
+              <p class="combo__price"><s>R$ 136</s> <strong>R$ 119</strong></p>
+              <a class="btn btn--red js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero o Combo Dupla.">Quero esse combo</a>
+            </div>
+          </article>
+
+          <article class="combo reveal">
+            <img class="combo__img"
+                 src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70"
+                 width="800" height="600" loading="lazy" decoding="async"
+                 alt="Pizza margherita de borda alta com manjericão fresco">
+            <div class="combo__body">
+              <p class="combo__label">Toda terça</p>
+              <h3 class="combo__title">Terça da Margherita</h3>
+              <p class="combo__desc">A clássica da casa com preço especial, no salão e no delivery.</p>
+              <p class="combo__price"><s>R$ 54</s> <strong>R$ 42</strong></p>
+              <a class="btn btn--red js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero aproveitar a Terça da Margherita.">Pedir Margherita</a>
+            </div>
+          </article>
+
+          <article class="combo combo--sweet reveal">
+            <img class="combo__img"
+                 src="https://images.unsplash.com/photo-1605621234603-421e591840cd?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70"
+                 width="800" height="600" loading="lazy" decoding="async"
+                 alt="Fatia de tiramisù com cacau polvilhado em um prato">
+            <div class="combo__body">
+              <p class="combo__label">Para fechar</p>
+              <h3 class="combo__title">Pizza + sobremesa</h3>
+              <p class="combo__desc">Qualquer pizza especial com um tiramisù por mais R$ 18.</p>
+              <p class="combo__price"><strong>+ R$ 18</strong></p>
+              <a class="btn btn--red js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero uma pizza especial com tiramisù.">Adicionar tiramisù</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA ============================================== -->
+    <section class="section gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="wrap gallery__head reveal">
+        <div>
+          <p class="kicker">Galeria</p>
+          <h2 class="title" id="gallery-title">Direto do forno <em>para a mesa.</em></h2>
+        </div>
+        <div class="gallery__controls">
+          <p class="gallery__hint">Arraste ou use as setas</p>
+          <button class="round-btn" type="button" data-strip-prev aria-label="Fotos anteriores">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg>
+          </button>
+          <button class="round-btn" type="button" data-strip-next aria-label="Próximas fotos">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <ul class="strip" data-strip aria-label="Fotos da pizzaria">
+        <li class="strip__item strip__item--tall">
+          <button class="strip__btn" type="button" data-full="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&amp;fit=crop&amp;w=1600&amp;q=75">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&amp;fit=crop&amp;w=600&amp;h=760&amp;q=65" width="600" height="760" loading="lazy" decoding="async" alt="Pizza recém-saída do forno sobre uma tábua de madeira, com o fogo da lenha ao fundo">
+            <span class="strip__cap">Recém-saída do forno</span>
+          </button>
+        </li>
+        <li class="strip__item">
+          <button class="strip__btn" type="button" data-full="https://images.unsplash.com/photo-1638981367753-e6e0f6371744?auto=format&amp;fit=crop&amp;w=1600&amp;q=75">
+            <img src="https://images.unsplash.com/photo-1638981367753-e6e0f6371744?auto=format&amp;fit=crop&amp;w=700&amp;h=560&amp;q=65" width="700" height="560" loading="lazy" decoding="async" alt="Mãos separando bolas de massa de pizza em uma caixa de fermentação">
+            <span class="strip__cap">Bolas de massa em descanso</span>
+          </button>
+        </li>
+        <li class="strip__item strip__item--tall">
+          <button class="strip__btn" type="button" data-full="https://images.unsplash.com/photo-1779832291336-bdd93c5d0bcd?auto=format&amp;fit=crop&amp;w=1200&amp;q=75">
+            <img src="https://images.unsplash.com/photo-1779832291336-bdd93c5d0bcd?auto=format&amp;fit=crop&amp;w=600&amp;h=760&amp;q=65" width="600" height="760" loading="lazy" decoding="async" alt="Mão segurando uma fatia de pizza de pepperoni com muçarela fresca">
+            <span class="strip__cap">Pepperoni e muçarela fresca</span>
+          </button>
+        </li>
+        <li class="strip__item">
+          <button class="strip__btn" type="button" data-full="https://images.unsplash.com/photo-1571477716456-d27a74eba772?auto=format&amp;fit=crop&amp;w=1200&amp;q=75">
+            <img src="https://images.unsplash.com/photo-1571477716456-d27a74eba772?auto=format&amp;fit=crop&amp;w=700&amp;h=560&amp;q=65" width="700" height="560" loading="lazy" decoding="async" alt="Burrata aberta sobre fatias de presunto cru e folhas de rúcula">
+            <span class="strip__cap">Burrata e presunto cru</span>
+          </button>
+        </li>
+        <li class="strip__item strip__item--tall">
+          <button class="strip__btn" type="button" data-full="https://images.unsplash.com/photo-1570946581013-83b974ed3fb7?auto=format&amp;fit=crop&amp;w=1600&amp;q=75">
+            <img src="https://images.unsplash.com/photo-1570946581013-83b974ed3fb7?auto=format&amp;fit=crop&amp;w=600&amp;h=760&amp;q=65" width="600" height="760" loading="lazy" decoding="async" alt="Pizzaiolo usando a pá para virar a pizza dentro de um forno a lenha aceso">
+            <span class="strip__cap">A pá e o fogo</span>
+          </button>
+        </li>
+        <li class="strip__item">
+          <button class="strip__btn" type="button" data-full="https://images.unsplash.com/photo-1655562378704-d5d0a8c3d442?auto=format&amp;fit=crop&amp;w=1600&amp;q=75">
+            <img src="https://images.unsplash.com/photo-1655562378704-d5d0a8c3d442?auto=format&amp;fit=crop&amp;w=700&amp;h=560&amp;q=65" width="700" height="560" loading="lazy" decoding="async" alt="Close de pizza margherita com queijo derretido e folhas de manjericão">
+            <span class="strip__cap">Margherita de perto</span>
+          </button>
+        </li>
+        <li class="strip__item strip__item--tall">
+          <button class="strip__btn" type="button" data-full="https://images.unsplash.com/photo-1564936281291-294551497d81?auto=format&amp;fit=crop&amp;w=1600&amp;q=75">
+            <img src="https://images.unsplash.com/photo-1564936281291-294551497d81?auto=format&amp;fit=crop&amp;w=600&amp;h=760&amp;q=65" width="600" height="760" loading="lazy" decoding="async" alt="Pizza branca com muçarela, tomate e manjericão em prato de cerâmica sobre mesa de granilite">
+            <span class="strip__cap">Pizza branca, saindo agora</span>
+          </button>
+        </li>
+        <li class="strip__item">
+          <button class="strip__btn" type="button" data-full="https://images.unsplash.com/photo-1676300185089-8781af127fee?auto=format&amp;fit=crop&amp;w=1600&amp;q=75">
+            <img src="https://images.unsplash.com/photo-1676300185089-8781af127fee?auto=format&amp;fit=crop&amp;w=700&amp;h=560&amp;q=65" width="700" height="560" loading="lazy" decoding="async" alt="Prato de salada caprese com rodelas de tomate, muçarela e manjericão">
+            <span class="strip__cap">Caprese para começar</span>
+          </button>
+        </li>
+      </ul>
+      <p class="wrap gallery__credit">Fotos ilustrativas para demonstração (Unsplash). Na versão real, entram as fotos da casa.</p>
+    </section>
+
+    <!-- DIFERENCIAIS ============================================== -->
+    <section class="section perks" id="diferenciais" aria-labelledby="perks-title">
+      <div class="wrap">
+        <header class="section-head section-head--light reveal">
+          <p class="kicker">Por que a Lievito</p>
+          <h2 class="title" id="perks-title">O que muda <em>na primeira mordida.</em></h2>
+        </header>
+        <ol class="perks__list">
+          <li class="perk reveal">
+            <svg class="perk__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>
+            <h3 class="perk__title">Fermentação lenta</h3>
+            <p>48 horas de descanso em câmara fria. A massa fica leve, digestiva e com borda cheia de alvéolos.</p>
+          </li>
+          <li class="perk reveal">
+            <svg class="perk__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-flame"/></svg>
+            <h3 class="perk__title">Forno a lenha</h3>
+            <p>Cerca de 450 graus e 90 segundos de forno. A borda tosta por fora e o recheio não resseca.</p>
+          </li>
+          <li class="perk reveal">
+            <svg class="perk__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-leaf"/></svg>
+            <h3 class="perk__title">Ingrediente de verdade</h3>
+            <p>Tomate pelado italiano, fior di latte fresco e manjericão da horta. Nada de molho pronto.</p>
+          </li>
+          <li class="perk reveal">
+            <svg class="perk__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-box"/></svg>
+            <h3 class="perk__title">Chega crocante</h3>
+            <p>Caixa com respiro e entrega própria num raio de 5&nbsp;km. A pizza chega como saiu do forno.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- VISITE: HORÁRIOS + LOCALIZAÇÃO ============================ -->
+    <section class="section visit" id="visite" aria-labelledby="visit-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Visite</p>
+          <h2 class="title" id="visit-title">Mesa posta a partir <em>das 18h.</em></h2>
+          <p class="tag-demo">Horários e endereço demonstrativos</p>
+        </header>
+
+        <div class="visit__grid">
+          <div class="hours reveal" id="horarios" aria-labelledby="hours-title">
+            <div class="hours__top">
+              <h3 class="hours__title" id="hours-title">Funcionamento</h3>
+              <p class="status" data-status hidden>
+                <span class="status__dot" aria-hidden="true"></span>
+                <span data-status-text></span>
+              </p>
+            </div>
+            <table class="hours__table">
+              <caption class="visually-hidden">Horário de funcionamento por dia da semana</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row">Segunda</th><td>Fechado</td></tr>
+                <tr data-day="2"><th scope="row">Terça</th><td>18h às 23h</td></tr>
+                <tr data-day="3"><th scope="row">Quarta</th><td>18h às 23h</td></tr>
+                <tr data-day="4"><th scope="row">Quinta</th><td>18h às 23h</td></tr>
+                <tr data-day="5"><th scope="row">Sexta</th><td>18h à 0h</td></tr>
+                <tr data-day="6"><th scope="row">Sábado</th><td>18h à 0h</td></tr>
+                <tr data-day="0"><th scope="row">Domingo</th><td>18h às 23h</td></tr>
+              </tbody>
+            </table>
+            <ul class="hours__notes">
+              <li><strong>Delivery:</strong> mesmo horário, pedidos até 30 min antes de fechar.</li>
+              <li><strong>Salão:</strong> sem reserva, por ordem de chegada. Grupos acima de 8 pessoas, avise pelo WhatsApp.</li>
+            </ul>
+          </div>
+
+          <div class="place reveal" id="localizacao" aria-labelledby="place-title">
+            <div class="map" role="img" aria-label="Mapa ilustrativo com a localização demonstrativa da pizzaria">
+              <svg viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <rect width="600" height="380" class="map__bg"/>
+                <path class="map__park" d="M40 250h150v110H40z"/>
+                <path class="map__block" d="M40 30h150v190H40zM220 30h150v120H220zM400 30h160v120H400zM220 180h150v180H220zM400 180h160v180H400z"/>
+                <path class="map__road" d="M0 165h600M205 0v380M385 0v380"/>
+                <path class="map__road map__road--minor" d="M0 235h205M470 150v30"/>
+                <path class="map__river" d="M0 330c90-30 140 20 210 0"/>
+                <text class="map__label" x="58" y="310">Praça</text>
+                <text class="map__label" x="420" y="158">Rua Exemplo</text>
+                <g class="map__pin" transform="translate(385 165)">
+                  <circle r="34" class="map__pulse"/>
+                  <path d="M0-4c-10-14-18-22-18-32a18 18 0 0 1 36 0c0 10-8 18-18 32Z" class="map__pin-shape"/>
+                  <circle cy="-36" r="6.5" fill="#F6EDE0"/>
+                </g>
+              </svg>
+            </div>
+            <div class="place__info">
+              <h3 class="place__title" id="place-title">Onde estamos</h3>
+              <address class="place__address">
+                Rua Exemplo, 000 · Bairro Demonstração<br>
+                Cidade do Cliente · UF
+              </address>
+              <p class="place__ref">Referência: esquina com a praça, fachada de tijolinho.</p>
+              <div class="place__actions">
+                <a class="btn btn--red js-demo" href="#localizacao" data-demo="Na versão real, este botão abre a rota até a pizzaria no Google Maps.">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
+                  Como chegar
+                </a>
+                <a class="btn btn--line js-demo" href="#localizacao" data-demo="Na versão real, este botão liga para o telefone da pizzaria.">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+                  (00) 0000-0000
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL ============================================== -->
+    <section class="final" id="pedido" aria-labelledby="final-title">
+      <img class="final__img"
+           src="https://images.unsplash.com/photo-1585828922344-85c9daa264b0?auto=format&amp;fit=crop&amp;w=1800&amp;h=1000&amp;q=65"
+           srcset="https://images.unsplash.com/photo-1585828922344-85c9daa264b0?auto=format&amp;fit=crop&amp;w=800&amp;h=1100&amp;q=60 800w,
+                   https://images.unsplash.com/photo-1585828922344-85c9daa264b0?auto=format&amp;fit=crop&amp;w=1800&amp;h=1000&amp;q=65 1800w"
+           sizes="100vw" width="1800" height="1000" loading="lazy" decoding="async" alt="">
+      <div class="wrap final__inner reveal">
+        <p class="kicker kicker--light">Bateu a fome?</p>
+        <h2 class="final__title" id="final-title">O forno já está aceso. <em>Peça a sua.</em></h2>
+        <p class="final__lead">Mande o seu pedido pelo WhatsApp. A gente confirma o valor, o tempo de entrega e já coloca a massa na pá.</p>
+        <a class="btn btn--cream btn--lg js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero fazer um pedido. Pode me ajudar?">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>
+          Pedir pelo WhatsApp
+        </a>
+        <p class="final__small">Entrega própria · retirada no balcão · pagamento na entrega</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER ============================================== -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo--light" href="#inicio" aria-label="Lievito Pizzaria, voltar ao início">
+          <svg class="logo__mark" viewBox="0 0 48 48" width="42" height="42" aria-hidden="true" focusable="false">
+            <circle cx="24" cy="24" r="23" fill="currentColor"/>
+            <circle cx="24" cy="24" r="19.5" fill="none" stroke="#1C1612" stroke-width="1" stroke-dasharray="1.5 2.2"/>
+            <path d="M24 10c4.2 5 7.6 8.4 7.6 14a7.6 7.6 0 0 1-15.2 0c0-3.2 1.6-5.6 3.6-7.6.2 2.4 1.2 4 2.8 4.8-.6-4.4.2-7.8 1.2-11.2Z" fill="#1C1612"/>
+            <path d="M24 26.5c1.7 1.6 2.6 2.8 2.6 4.4a2.6 2.6 0 0 1-5.2 0c0-1.6.9-2.8 2.6-4.4Z" fill="currentColor"/>
+            <path d="M14 37.5h20" stroke="#1C1612" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="logo__text">
+            <span class="logo__name">Lievito</span>
+            <span class="logo__tag">Pizzaria<span class="logo__tag-more"> · forno a lenha</span></span>
+          </span>
+        </a>
+        <p class="footer__text">Pizza de fermentação natural, assada na lenha, para comer no salão ou em casa.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Links do rodapé">
+        <h2 class="footer__heading">Navegue</h2>
+        <ul>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#combos">Combos</a></li>
+          <li><a href="#a-casa">A casa</a></li>
+          <li><a href="#visite">Horários e endereço</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h2 class="footer__heading">Contato</h2>
+        <ul>
+          <li><a class="js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Vim pelo site da Lievito.">WhatsApp (00) 00000-0000</a></li>
+          <li>Rua Exemplo, 000 · Bairro Demonstração</li>
+          <li>Ter a dom · a partir das 18h</li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__heading">Siga a gente</h2>
+        <ul class="social">
+          <li><a class="social__link js-demo" href="#" data-demo="Na versão real, este ícone abre o Instagram da pizzaria." aria-label="Instagram (demonstrativo)"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+          <li><a class="social__link js-demo" href="#" data-demo="Na versão real, este ícone abre a página da pizzaria no Facebook." aria-label="Facebook (demonstrativo)"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-facebook"/></svg></a></li>
+          <li><a class="social__link js-demo" href="#" data-demo="Na versão real, este ícone abre o TikTok da pizzaria." aria-label="TikTok (demonstrativo)"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tiktok"/></svg></a></li>
+        </ul>
+        <p class="footer__handle">@lievito.demo</p>
+      </div>
+    </div>
+
+    <div class="wrap footer__bottom">
+      <p>© <span data-year>2026</span> Lievito Pizzaria · marca fictícia</p>
+      <p>Site demonstrativo. Nome, preços, endereço, telefone, horários e redes sociais são ilustrativos. Fotos: Unsplash.</p>
+    </div>
+  </footer>
+
+  <!-- Barra fixa de pedido (celular) -->
+  <aside class="order-bar" data-order-bar aria-label="Pedido rápido">
+    <a class="btn btn--red order-bar__btn js-wa" href="https://wa.me/55XXXXXXXXXXX" data-msg="Olá! Quero fazer um pedido.">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>
+      Pedir pelo WhatsApp
+    </a>
+    <a class="order-bar__menu" href="#cardapio">Cardápio</a>
+  </aside>
+
+  <!-- Visualizador da galeria -->
+  <dialog class="viewer" data-viewer aria-label="Visualizador de fotos">
+    <figure class="viewer__figure">
+      <img data-viewer-img src="data:," alt="">
+      <figcaption class="viewer__cap">
+        <span data-viewer-cap></span>
+        <span class="viewer__count" data-viewer-count></span>
+      </figcaption>
+    </figure>
+    <button class="round-btn round-btn--dark viewer__close" type="button" data-viewer-close aria-label="Fechar">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+    </button>
+    <button class="round-btn round-btn--dark viewer__prev" type="button" data-viewer-prev aria-label="Foto anterior">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg>
+    </button>
+    <button class="round-btn round-btn--dark viewer__next" type="button" data-viewer-next aria-label="Próxima foto">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg>
+    </button>
+  </dialog>
+
+  <!-- Aviso das ações demonstrativas -->
+  <div class="toast" data-toast role="status" aria-live="polite">
+    <svg class="toast__icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg>
+    <p data-toast-text></p>
+  </div>
+
+  <!-- Ícones -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.24-1.37A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.81.83-3.03-.2-.31a8.2 8.2 0 1 1 6.95 3.86Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.71-1.33.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.7 2.7 0 0 0-.85 2.02 4.7 4.7 0 0 0 .99 2.5 10.8 10.8 0 0 0 4.13 3.65c1.54.66 2.14.72 2.91.6.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a11 11 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6A2 2 0 0 1 18.4 20 15.5 15.5 0 0 1 4 5.6a2 2 0 0 1 2.6-2.1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v6M12 7.2v.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8.5V7c0-.8.4-1.2 1.3-1.2H17V2.6h-2.7C11.5 2.6 10.5 4.3 10.5 7v1.5H8V12h2.5v9.4H14V12h2.6l.4-3.5Z" fill="currentColor"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3.1a7 7 0 0 1-3.8-1.2v6.1a5.8 5.8 0 1 1-5.8-5.8c.3 0 .6 0 .9.1v3.2a2.7 2.7 0 1 0 1.8 2.5V3h3Z" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 48 48"><circle cx="24" cy="26" r="16" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M24 17v9l6 4M19 5h10M24 5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 48 48"><path d="M24 4c7 8 12 13.5 12 22a12 12 0 0 1-24 0c0-5 2.5-9 5.5-12 .4 3.8 2 6.2 4.4 7.4C21 16 22.4 10 24 4Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 29c2.6 2.6 4 4.4 4 7a4 4 0 0 1-8 0c0-2.6 1.4-4.4 4-7Z" fill="currentColor"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 48 48"><path d="M10 38C8 20 20 8 40 8c0 20-12 32-30 30Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M10 38 30 18M20 28h8M24 24v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-box" viewBox="0 0 48 48"><path d="M6 18h36v20H6zM6 18l6-8h24l6 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M14 26h6M14 31h10M33 10v3M28 10v3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
