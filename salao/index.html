@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espaço Bella · Salão de beleza com hora marcada (site demonstrativo)</title>
+  <meta name="description" content="Site demonstrativo de salão de beleza: corte, escova, coloração, mechas, progressiva, manicure, sobrancelha e maquiagem com agendamento pelo WhatsApp. Marca, preços e endereço fictícios.">
+  <!-- Site demonstrativo: impede indexação. Remover esta linha na versão real do salão. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F6F1EA">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Espaço Bella (demonstração)">
+  <meta property="og:description" content="Cabelo, unhas e estética em um só lugar, com hora marcada. Agende pelo WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1638064432604-8da1fc75de09?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+
+  <link rel="icon" href="assets/logo/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preload" href="assets/fonts/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Espaço Bella (demonstração)",
+    "description": "Marca fictícia criada para demonstração. Substituir pelos dados reais do salão.",
+    "image": "https://images.unsplash.com/photo-1638064432604-8da1fc75de09?auto=format&fit=crop&w=1200&q=70",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Exemplo, 000",
+      "addressLocality": "Cidade",
+      "addressRegion": "CE",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- 1. TOPO FIXO -->
+  <header class="site-header" data-header>
+    <p class="demo-strip">
+      <span class="demo-strip__short">Site demonstrativo · dados fictícios</span>
+      <span class="demo-strip__long">Site demonstrativo: marca, preços, endereço e contatos são fictícios.</span>
+    </p>
+    <div class="container site-header__bar">
+      <a class="brand" href="#inicio" aria-label="Espaço Bella, voltar ao início">
+        <svg class="brand__mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+          <path d="M15 11.5h6.2c3.1 0 5 1.6 5 4.1 0 1.9-1.1 3.2-2.9 3.7 2.3.4 3.7 1.9 3.7 4.1 0 2.9-2.2 4.6-5.6 4.6H15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M17.4 11.5v16.5M17.4 19.6h4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <circle class="brand__dot" cx="31.5" cy="9" r="2.6"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Espaço Bella</span>
+          <span class="brand__tag">Salão de beleza</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="#servicos">Serviços</a></li>
+          <li><a class="nav__link" href="#galeria">Galeria</a></li>
+          <li><a class="nav__link" href="#sobre">Sobre</a></li>
+          <li><a class="nav__link" href="#como-agendar">Como agendar</a></li>
+          <li><a class="nav__link" href="#endereco">Endereço</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--terra btn--sm js-wa" href="#como-agendar" data-msg="Olá! Quero agendar um horário no Espaço Bella.">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+        Agendar
+      </a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 2. HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal">Cabelo · Unhas · Estética</p>
+          <h1 class="hero__title reveal" id="hero-title"><span class="hero__line">Beleza com calma,</span> <em>do jeito que você gosta.</em></h1>
+          <p class="hero__lead reveal">
+            Corte, cor, escova, unhas e maquiagem num espaço tranquilo, com hora marcada e uma equipe que escuta antes de começar.
+          </p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--terra btn--lg js-wa" href="#como-agendar" data-msg="Olá! Quero agendar um horário no Espaço Bella.">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+              Agendar pelo WhatsApp
+            </a>
+            <a class="btn btn--line btn--lg" href="#servicos">Ver serviços e preços</a>
+          </div>
+        </div>
+
+        <figure class="hero__media reveal">
+          <div class="hero__frame">
+            <img src="https://images.unsplash.com/photo-1638064432604-8da1fc75de09?auto=format&amp;fit=crop&amp;w=900&amp;h=1125&amp;q=70"
+                 srcset="https://images.unsplash.com/photo-1638064432604-8da1fc75de09?auto=format&amp;fit=crop&amp;w=600&amp;h=750&amp;q=70 600w,
+                         https://images.unsplash.com/photo-1638064432604-8da1fc75de09?auto=format&amp;fit=crop&amp;w=900&amp;h=1125&amp;q=70 900w,
+                         https://images.unsplash.com/photo-1638064432604-8da1fc75de09?auto=format&amp;fit=crop&amp;w=1200&amp;h=1500&amp;q=70 1200w"
+                 sizes="(min-width: 960px) 520px, 92vw"
+                 width="900" height="1125" fetchpriority="high"
+                 alt="Mulher de cabelo longo ondulado em tons de cobre e mel">
+          </div>
+          <figcaption class="hero__note">
+            <span class="hero__note-title">Ter a Sáb</span>
+            <span>com hora marcada</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+      <ul class="hero__facts reveal" role="list">
+        <li><strong>3 áreas</strong><span>cabelo, unhas e estética</span></li>
+        <li><strong>Hora marcada</strong><span>sem fila e sem pressa</span></li>
+        <li><strong>Material esterilizado</strong><span>em todos os atendimentos</span></li>
+      </ul>
+      </div>
+    </section>
+
+    <!-- 3. SERVIÇOS E PREÇOS -->
+    <section class="section services" id="servicos" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Serviços e preços</p>
+          <h2 class="section-title reveal" id="services-title">Escolha o serviço e <em>agende em um toque.</em></h2>
+          <p class="section-lead reveal">O botão “Agendar” abre o WhatsApp com a mensagem pronta. Valores a partir de, conforme comprimento e volume do cabelo.</p>
+          <p class="demo-tag reveal">Preços demonstrativos</p>
+        </header>
+
+        <div class="menu">
+          <!-- Cabelo -->
+          <section class="menu__cat menu__cat--hair reveal" aria-labelledby="cat-cabelo">
+            <header class="menu__head">
+              <span class="menu__num" aria-hidden="true">01</span>
+              <h3 class="menu__title" id="cat-cabelo">Cabelo</h3>
+            </header>
+            <ul class="menu__list" role="list">
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Corte feminino</h4>
+                  <p class="item__desc">Com lavagem e finalização. Cerca de 1h.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 70</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: corte feminino." aria-label="Agendar corte feminino pelo WhatsApp">Agendar</a>
+              </li>
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Escova</h4>
+                  <p class="item__desc">Lisa ou modelada, com lavagem. Cerca de 50 min.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 45</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: escova." aria-label="Agendar escova pelo WhatsApp">Agendar</a>
+              </li>
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Hidratação</h4>
+                  <p class="item__desc">Máscara de tratamento e escova. Cerca de 1h15.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 60</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: hidratação." aria-label="Agendar hidratação pelo WhatsApp">Agendar</a>
+              </li>
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Coloração</h4>
+                  <p class="item__desc">Cor global ou retoque de raiz. Cerca de 2h.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 130</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: coloração." aria-label="Agendar coloração pelo WhatsApp">Agendar</a>
+              </li>
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Mechas</h4>
+                  <p class="item__desc">Luzes, morena iluminada ou balaiagem, com tonalização. Cerca de 4h.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 280</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: mechas." aria-label="Agendar mechas pelo WhatsApp">Agendar</a>
+              </li>
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Progressiva</h4>
+                  <p class="item__desc">Alinhamento dos fios sem formol. Cerca de 3h.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 220</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: progressiva." aria-label="Agendar progressiva pelo WhatsApp">Agendar</a>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Unhas -->
+          <section class="menu__cat reveal" aria-labelledby="cat-unhas">
+            <header class="menu__head">
+              <span class="menu__num" aria-hidden="true">02</span>
+              <h3 class="menu__title" id="cat-unhas">Unhas</h3>
+            </header>
+            <ul class="menu__list" role="list">
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Manicure</h4>
+                  <p class="item__desc">Cutilagem e esmaltação. Cerca de 40 min.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 25</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: manicure." aria-label="Agendar manicure pelo WhatsApp">Agendar</a>
+              </li>
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Pedicure</h4>
+                  <p class="item__desc">Cutilagem, lixamento e esmaltação. Cerca de 50 min.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 30</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: pedicure." aria-label="Agendar pedicure pelo WhatsApp">Agendar</a>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Estética -->
+          <section class="menu__cat reveal" aria-labelledby="cat-estetica">
+            <header class="menu__head">
+              <span class="menu__num" aria-hidden="true">03</span>
+              <h3 class="menu__title" id="cat-estetica">Estética</h3>
+            </header>
+            <ul class="menu__list" role="list">
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Design de sobrancelha</h4>
+                  <p class="item__desc">Medição do rosto e modelagem com pinça. Cerca de 30 min.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 35</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: design de sobrancelha." aria-label="Agendar design de sobrancelha pelo WhatsApp">Agendar</a>
+              </li>
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Depilação</h4>
+                  <p class="item__desc">Com cera, por região: buço, axilas ou pernas. Cerca de 20 min.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 20</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: depilação." aria-label="Agendar depilação pelo WhatsApp">Agendar</a>
+              </li>
+              <li class="item">
+                <div class="item__info">
+                  <h4 class="item__name">Maquiagem</h4>
+                  <p class="item__desc">Social, para eventos e formaturas. Cerca de 1h.</p>
+                </div>
+                <p class="item__price"><span>R$</span> 140</p>
+                <a class="item__btn js-wa" href="#como-agendar" data-msg="Olá! Quero agendar: maquiagem." aria-label="Agendar maquiagem pelo WhatsApp">Agendar</a>
+              </li>
+            </ul>
+          </section>
+        </div>
+        <p class="services__note reveal">Preços e durações fictícios, apenas para demonstração. Cabelos longos ou volumosos podem ter acréscimo.</p>
+      </div>
+    </section>
+
+    <!-- 4. GALERIA -->
+    <section class="section gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow reveal">Galeria</p>
+            <h2 class="section-title reveal" id="gallery-title">O espaço e <em>os trabalhos.</em></h2>
+          </div>
+          <p class="section-lead reveal">Toque em uma foto para ampliar. Imagens ilustrativas de banco de imagens.</p>
+        </header>
+
+        <ul class="gallery__grid" role="list" data-gallery>
+          <li class="gallery__item gallery__item--tall reveal">
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1695527081827-fdbc4e77be9b?auto=format&amp;fit=crop&amp;w=1400&amp;q=75">
+              <img src="https://images.unsplash.com/photo-1695527081827-fdbc4e77be9b?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=70" width="600" height="800" loading="lazy" decoding="async" alt="Lavatório com poltrona preta, planta e parede de azulejos brancos">
+              <span class="gallery__cap">Lavatório</span>
+            </button>
+          </li>
+          <li class="gallery__item gallery__item--wide reveal">
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&amp;fit=crop&amp;w=1400&amp;q=75">
+              <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=70" width="900" height="600" loading="lazy" decoding="async" alt="Cabeleireira fazendo escova com secador e escova redonda">
+              <span class="gallery__cap">Escova modelada</span>
+            </button>
+          </li>
+          <li class="gallery__item reveal">
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1658322558683-2524c9b62d04?auto=format&amp;fit=crop&amp;w=1400&amp;q=75">
+              <img src="https://images.unsplash.com/photo-1658322558683-2524c9b62d04?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70" width="600" height="600" loading="lazy" decoding="async" alt="Cabelo curto castanho com mechas acobreadas">
+              <span class="gallery__cap">Coloração acobreada</span>
+            </button>
+          </li>
+          <li class="gallery__item reveal">
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1707812343087-c9ff9e5abb43?auto=format&amp;fit=crop&amp;w=1400&amp;q=75">
+              <img src="https://images.unsplash.com/photo-1707812343087-c9ff9e5abb43?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70" width="600" height="600" loading="lazy" decoding="async" alt="Cabeleireira aplicando mechas com papel-alumínio">
+              <span class="gallery__cap">Mechas</span>
+            </button>
+          </li>
+          <li class="gallery__item gallery__item--tall reveal">
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1709477542170-f11ee7d471a0?auto=format&amp;fit=crop&amp;w=1400&amp;q=75">
+              <img src="https://images.unsplash.com/photo-1709477542170-f11ee7d471a0?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=70" width="600" height="800" loading="lazy" decoding="async" alt="Maquiadora aplicando sombra nos olhos de uma cliente">
+              <span class="gallery__cap">Maquiagem</span>
+            </button>
+          </li>
+          <li class="gallery__item reveal">
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&amp;fit=crop&amp;w=1400&amp;q=75">
+              <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70" width="600" height="600" loading="lazy" decoding="async" alt="Cabelo castanho sendo cacheado com modelador">
+              <span class="gallery__cap">Cachos com modelador</span>
+            </button>
+          </li>
+          <li class="gallery__item gallery__item--wide reveal">
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&amp;fit=crop&amp;w=1400&amp;q=75">
+              <img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=70" width="900" height="600" loading="lazy" decoding="async" alt="Cliente lavando o cabelo no lavatório do salão">
+              <span class="gallery__cap">Lavagem e tratamento</span>
+            </button>
+          </li>
+          <li class="gallery__item reveal">
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&amp;fit=crop&amp;w=1400&amp;q=75">
+              <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&amp;fit=crop&amp;w=600&amp;h=600&amp;q=70" width="600" height="600" loading="lazy" decoding="async" alt="Pincéis, batons e pó de maquiagem sobre fundo bege">
+              <span class="gallery__cap">Maquiagem para eventos</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. SOBRE O SALÃO -->
+    <section class="section about" id="sobre" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <figure class="about__media reveal">
+          <img src="https://images.unsplash.com/photo-1695527081848-1e46c06e6458?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70"
+               srcset="https://images.unsplash.com/photo-1695527081848-1e46c06e6458?auto=format&amp;fit=crop&amp;w=600&amp;h=733&amp;q=70 600w,
+                       https://images.unsplash.com/photo-1695527081848-1e46c06e6458?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70 900w"
+               sizes="(min-width: 960px) 460px, 92vw"
+               width="900" height="1100" loading="lazy" decoding="async"
+               alt="Cabeleireira atendendo uma cliente em salão claro com janelas grandes">
+        </figure>
+
+        <div class="about__content">
+          <p class="eyebrow reveal">Sobre o salão</p>
+          <h2 class="section-title reveal" id="about-title">Um espaço para <em>cuidar de você.</em></h2>
+          <p class="reveal">
+            O Espaço Bella reúne cabelo, unhas e estética no mesmo endereço, para você resolver tudo numa visita só. O ambiente é claro e tranquilo, e cada atendimento começa com uma conversa sobre o que você quer.
+          </p>
+          <p class="demo-tag reveal">Salão e história fictícios</p>
+
+          <ol class="perks" role="list">
+            <li class="perk reveal">
+              <span class="perk__num" aria-hidden="true">i.</span>
+              <div>
+                <h3 class="perk__title">Tudo num lugar só</h3>
+                <p>Faça o cabelo, as unhas e a sobrancelha no mesmo dia, com horários combinados em sequência.</p>
+              </div>
+            </li>
+            <li class="perk reveal">
+              <span class="perk__num" aria-hidden="true">ii.</span>
+              <div>
+                <h3 class="perk__title">Higiene de verdade</h3>
+                <p>Alicates esterilizados em autoclave, lixas descartáveis e toalhas limpas para cada cliente.</p>
+              </div>
+            </li>
+            <li class="perk reveal">
+              <span class="perk__num" aria-hidden="true">iii.</span>
+              <div>
+                <h3 class="perk__title">Produtos profissionais</h3>
+                <p>Coloração, tratamentos e maquiagem de marcas profissionais, indicados para o seu tipo de cabelo e pele.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COMO AGENDAR -->
+    <section class="section steps" id="como-agendar" aria-labelledby="steps-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow eyebrow--light reveal">Como agendar</p>
+          <h2 class="section-title reveal" id="steps-title">Três passos, <em>sem complicação.</em></h2>
+        </header>
+
+        <ol class="steps__list" role="list">
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">1</span>
+            <h3 class="step__title">Escolha o serviço</h3>
+            <p>Veja a lista de serviços e toque em “Agendar” no que você quer.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">2</span>
+            <h3 class="step__title">Mande a mensagem</h3>
+            <p>O WhatsApp abre com o texto pronto. Diga o dia e o horário que prefere.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">3</span>
+            <h3 class="step__title">Receba a confirmação</h3>
+            <p>Respondemos com o horário confirmado. Para remarcar, é só avisar com 24h.</p>
+          </li>
+        </ol>
+
+        <div class="steps__cta reveal">
+          <a class="btn btn--terra btn--lg js-wa" href="#como-agendar" data-msg="Olá! Quero agendar um horário no Espaço Bella.">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+            Agendar pelo WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ENDEREÇO E HORÁRIO -->
+    <section class="section location" id="endereco" aria-labelledby="location-title">
+      <div class="container location__grid">
+        <div class="location__content">
+          <p class="eyebrow reveal">Endereço e horário</p>
+          <h2 class="section-title reveal" id="location-title">Venha nos <em>visitar.</em></h2>
+          <p class="demo-tag reveal">Endereço, horários e contatos fictícios</p>
+
+          <address class="location__address reveal">
+            Rua Exemplo, 000<br>
+            Bairro Demonstrativo<br>
+            Cidade – CE
+          </address>
+
+          <ul class="location__contacts reveal" role="list">
+            <li><span>Telefone</span> (00) 00000-0000</li>
+            <li><span>E-mail</span> contato@exemplo.com.br</li>
+          </ul>
+
+          <div class="location__actions reveal">
+            <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Exemplo%2C%20000" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>
+              Abrir no mapa
+            </a>
+            <a class="btn btn--terra js-wa" href="#como-agendar" data-msg="Olá! Quero agendar um horário no Espaço Bella.">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+              Agendar
+            </a>
+          </div>
+        </div>
+
+        <div class="hours-card reveal">
+          <h3 class="hours-card__title">Horário de funcionamento</h3>
+          <dl class="hours">
+            <div><dt>Segunda</dt><dd>Fechado</dd></div>
+            <div><dt>Terça a sexta</dt><dd>9h às 19h</dd></div>
+            <div><dt>Sábado</dt><dd>8h às 18h</dd></div>
+            <div><dt>Domingo</dt><dd>Fechado</dd></div>
+          </dl>
+          <p class="hours-card__note">Atendimento com hora marcada. Tolerância de 15 minutos de atraso.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <a class="brand brand--light" href="#inicio" aria-label="Espaço Bella, voltar ao início">
+        <svg class="brand__mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+          <path d="M15 11.5h6.2c3.1 0 5 1.6 5 4.1 0 1.9-1.1 3.2-2.9 3.7 2.3.4 3.7 1.9 3.7 4.1 0 2.9-2.2 4.6-5.6 4.6H15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M17.4 11.5v16.5M17.4 19.6h4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <circle class="brand__dot" cx="31.5" cy="9" r="2.6"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Espaço Bella</span>
+          <span class="brand__tag">Salão de beleza</span>
+        </span>
+      </a>
+      <nav aria-label="Rodapé">
+        <ul class="footer__nav" role="list">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#como-agendar">Como agendar</a></li>
+          <li><a href="#endereco">Endereço</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p><strong>Projeto demonstrativo.</strong> Espaço Bella é uma marca fictícia. Preços, endereço, horários e contatos não são reais. Fotos ilustrativas: <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a>.</p>
+      <p class="footer__credit">Site feito por Lucas Lima</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="wa-float js-wa" href="#como-agendar" data-msg="Olá! Quero agendar um horário no Espaço Bella." aria-label="Agendar pelo WhatsApp (demonstrativo)">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+  </a>
+
+  <!-- Aviso das ações demonstrativas -->
+  <div class="toast" role="status" aria-live="polite" data-toast>
+    <p class="toast__title">Demonstração</p>
+    <p class="toast__text" data-toast-text></p>
+  </div>
+
+  <!-- Visualizador da galeria -->
+  <dialog class="lightbox" aria-label="Galeria ampliada" data-lightbox>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="data:," alt="" data-lightbox-img>
+      <figcaption class="lightbox__cap"><span data-lightbox-cap></span> <span class="lightbox__count" data-lightbox-count></span></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__btn--close" type="button" data-lightbox-close aria-label="Fechar galeria">✕</button>
+    <button class="lightbox__btn lightbox__btn--prev" type="button" data-lightbox-prev aria-label="Foto anterior">←</button>
+    <button class="lightbox__btn lightbox__btn--next" type="button" data-lightbox-next aria-label="Próxima foto">→</button>
+  </dialog>
+
+  <!-- Ícones (SVG sprite) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+  </svg>
+
+  <!--
+    NÚMERO DO WHATSAPP
+    Única variável com o número (somente dígitos: 55 + DDD + número).
+    Todos os botões "Agendar" do site leem este valor.
+  -->
+  <script>
+    var WHATSAPP = "55XXXXXXXXXXX";
+  </script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
